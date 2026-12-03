@@ -1,0 +1,58 @@
+// ASUMSI VISUAL: Konfigurasi cahaya untuk preset Siang, Sore, dan Malam
+export const LIGHTING_PRESETS = {
+  siang: {
+    label: 'Siang',
+    bg: '#dfe6ee',
+    hemiSky: '#EAF6FF',
+    hemiGround: '#7C9A6A',
+    hemiIntensity: 0.85,
+    ambientIntensity: 0.25,
+    ambientColor: '#fff7ed',
+    sunIntensity: 1.55,
+    sunColor: '#FFF4E0',
+    sunPos: [-2.6, 4.0, 2.2],
+    interiorIntensity: 0.42,
+    interiorColor: '#ffe7c2',
+    streetLampIntensity: 0.0,
+    bulbEmissive: 0.0,
+  },
+  sore: {
+    label: 'Sore',
+    bg: '#c9a38d',
+    hemiSky: '#FFD8B8',
+    hemiGround: '#7A5B47',
+    hemiIntensity: 0.72,
+    ambientIntensity: 0.22,
+    ambientColor: '#ffd9b3',
+    sunIntensity: 1.35,
+    sunColor: '#ffb066',
+    sunPos: [-3.4, 1.8, 2.6],
+    interiorIntensity: 0.52,
+    interiorColor: '#ffd89e',
+    streetLampIntensity: 0.25,
+    bulbEmissive: 1.0,
+  },
+  malam: {
+    label: 'Malam',
+    bg: '#0f1626',
+    hemiSky: '#3A4F7A',
+    hemiGround: '#161F2E',
+    hemiIntensity: 0.42,
+    ambientIntensity: 0.12,
+    ambientColor: '#486090',
+    sunIntensity: 0.28,
+    sunColor: '#6f8eff',
+    sunPos: [-2.2, 3.4, 2.0],
+    interiorIntensity: 0.55,
+    interiorColor: '#ffcf88',
+    streetLampIntensity: 0.55,
+    bulbEmissive: 3.2,
+  },
+};
+
+// Posisi 3 lampu jalan di koordinat Three.js (Y-up, konversi dari Blender Z-up: X, Z, -Y)
+export const STREETLAMP_POSITIONS = [
+  [-0.34, 0.26, 0.83],
+  [0.48, 0.26, 0.83],
+  [0.85, 0.26, -0.04],
+];

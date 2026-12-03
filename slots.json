@@ -1,0 +1,206 @@
+[
+  {
+    "nama": "Slot_Leader",
+    "posisi": {
+      "x": 0.27,
+      "y": 0.302,
+      "z": 0.499
+    },
+    "rotasi_z": 3.1416,
+    "lantai_area": "Lantai2",
+    "status": "aktif",
+    "karakter": "Karakter_Leader"
+  },
+  {
+    "nama": "Slot_SPV",
+    "posisi": {
+      "x": 0.27,
+      "y": 0.132,
+      "z": 0.499
+    },
+    "rotasi_z": 3.1416,
+    "lantai_area": "Lantai2",
+    "status": "aktif",
+    "karakter": "Karakter_SPV"
+  },
+  {
+    "nama": "Slot_Riska",
+    "posisi": {
+      "x": 0.302,
+      "y": -0.14,
+      "z": 0.499
+    },
+    "rotasi_z": 1.5708,
+    "lantai_area": "Lantai2",
+    "status": "aktif",
+    "karakter": "Karakter_Riska"
+  },
+  {
+    "nama": "Slot_Wulan",
+    "posisi": {
+      "x": 0.302,
+      "y": -0.3,
+      "z": 0.499
+    },
+    "rotasi_z": 1.5708,
+    "lantai_area": "Lantai2",
+    "status": "aktif",
+    "karakter": "Karakter_Wulan"
+  },
+  {
+    "nama": "Slot_Tiara",
+    "posisi": {
+      "x": 0.04,
+      "y": -0.332,
+      "z": 0.499
+    },
+    "rotasi_z": 0.0,
+    "lantai_area": "Lantai2",
+    "status": "aktif",
+    "karakter": "Karakter_Tiara"
+  },
+  {
+    "nama": "Slot_Dito",
+    "posisi": {
+      "x": -0.14,
+      "y": -0.332,
+      "z": 0.499
+    },
+    "rotasi_z": 0.0,
+    "lantai_area": "Lantai2",
+    "status": "aktif",
+    "karakter": "Karakter_Dito"
+  },
+  {
+    "nama": "Slot_Cadangan_01",
+    "posisi": {
+      "x": 0.08,
+      "y": 0.302,
+      "z": 0.499
+    },
+    "rotasi_z": 3.1416,
+    "lantai_area": "Lantai2",
+    "status": "kosong",
+    "karakter": null
+  },
+  {
+    "nama": "Slot_Kino",
+    "posisi": {
+      "x": 0.27,
+      "y": 0.302,
+      "z": 0.099
+    },
+    "rotasi_z": 3.1416,
+    "lantai_area": "Lantai1",
+    "status": "aktif",
+    "karakter": "Karakter_Kino"
+  },
+  {
+    "nama": "Slot_Lipo",
+    "posisi": {
+      "x": 0.27,
+      "y": 0.132,
+      "z": 0.099
+    },
+    "rotasi_z": 3.1416,
+    "lantai_area": "Lantai1",
+    "status": "aktif",
+    "karakter": "Karakter_Lipo"
+  },
+  {
+    "nama": "Slot_Zenvi",
+    "posisi": {
+      "x": 0.302,
+      "y": -0.14,
+      "z": 0.099
+    },
+    "rotasi_z": 1.5708,
+    "lantai_area": "Lantai1",
+    "status": "aktif",
+    "karakter": "Karakter_Zenvi"
+  },
+  {
+    "nama": "Slot_Bayu",
+    "posisi": {
+      "x": 0.302,
+      "y": -0.3,
+      "z": 0.099
+    },
+    "rotasi_z": 1.5708,
+    "lantai_area": "Lantai1",
+    "status": "aktif",
+    "karakter": "Karakter_Bayu"
+  },
+  {
+    "nama": "Slot_Upload",
+    "posisi": {
+      "x": 0.04,
+      "y": -0.292,
+      "z": 0.099
+    },
+    "rotasi_z": 0.0,
+    "lantai_area": "Lantai1",
+    "status": "aktif",
+    "karakter": "Karakter_Upload"
+  },
+  {
+    "nama": "Slot_Cadangan_02",
+    "posisi": {
+      "x": -0.332,
+      "y": -0.14,
+      "z": 0.099
+    },
+    "rotasi_z": -1.5708,
+    "lantai_area": "Lantai1",
+    "status": "kosong",
+    "karakter": null
+  },
+  {
+    "nama": "Slot_Luar_01",
+    "posisi": {
+      "x": -0.44,
+      "y": -0.78,
+      "z": 0.035
+    },
+    "rotasi_z": 0.0,
+    "lantai_area": "CoffeeShop",
+    "status": "kosong",
+    "karakter": null
+  },
+  {
+    "nama": "Slot_Luar_02",
+    "posisi": {
+      "x": -0.6,
+      "y": -0.78,
+      "z": 0.035
+    },
+    "rotasi_z": 0.0,
+    "lantai_area": "CoffeeShop",
+    "status": "kosong",
+    "karakter": null
+  },
+  {
+    "nama": "Slot_Luar_03",
+    "posisi": {
+      "x": 0.72,
+      "y": 0.28,
+      "z": 0.035
+    },
+    "rotasi_z": 1.5708,
+    "lantai_area": "TamanBaca",
+    "status": "kosong",
+    "karakter": null
+  },
+  {
+    "nama": "Slot_Luar_04",
+    "posisi": {
+      "x": 0.66,
+      "y": 0.22,
+      "z": 0.035
+    },
+    "rotasi_z": 0.0,
+    "lantai_area": "TamanBaca",
+    "status": "kosong",
+    "karakter": null
+  }
+]

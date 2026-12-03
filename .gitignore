@@ -1,0 +1,23 @@
+# Dependencies & build
+**/node_modules/
+**/dist/
+
+# Rahasia & data lokal server (JANGAN di-upload ke GitHub)
+**/server/data/
+proyek/
+
+# Folder uji/arsip besar
+TES-FIX/
+*.zip
+
+# Backup & file perantara Blender
+*.blend1
+preview_*.png
+gedung.blend
+gedung_cahaya.blend
+gedung_kantor.blend
+gedung_lingkungan.blend
+
+# OS / Editor
+.DS_Store
+Thumbs.db
